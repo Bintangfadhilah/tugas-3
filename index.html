@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 style="text-align: center;">Pendaftaran siswa baru</h1>
+    <fieldset>
+        <form action="tambah data">
+            <label for="nama" >Masukan nama anda :</label>
+            <br>
+            <input type="nama" id="nama" placeholder="Masukan nama" required>
+            <br><br>
+
+            <label for="email"> Masukan email anda :</label>
+            <br>
+            <input type="email" id="email" placeholder="xxx@gmail.comjj" required>
+            <br><br>
+
+            <label for="number">Masukan nomer hp :</label>
+            <br>
+            <input type="number" id="number" placeholder="Nomer hp (aktif)" required pattern="[0-9] {10,13}">
+            <br><br>
+
+            <label for="date">Masukan tanggal lahir anda : </label>
+            <br>
+            <input type="date" id="date" required>
+            <br><br>
+
+            <label for="gender">Pilih gender anda</label>
+            <br>
+            <input type="radio" name="gender" value="laki-laki">laki-laki
+            <br>
+            <input type="radio" name="gender" value="perempuan">Perempuan
+            <br><br>
+
+            <label for="jurusan">Pilih jurusan
+                <select name="jurusan" id="jurusan">
+                    <option value="RPL">RPL</option>
+                    <option value="DKV">DKV</option>
+                </select>
+            </label>
+            <br><br>
+
+            <label for="file">upload pasphoto</label>
+            <br>
+            <input type="file" id="file" name="file" required>
+            <br><br>
+
+            <label for="alamat">Masukan alamat rumah anda :</label>
+            <br>
+            <textarea name="alamat" id="alamat" placeholder="Masukan alamat anda" required></textarea>
+            <br><br>
+
+            <label for="pass">Masukan Password anda</label>
+            <br>
+            <input type="password" id="pass" minlength="8" maxlength="10" placeholder="minimal 8 karakter" required>
+            <br><br>
+
+            <input type="submit" value="konfirmasi">
+
+        </form>
+    </fieldset>
+</body>
+</html>
